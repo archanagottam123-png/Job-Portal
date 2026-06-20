@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Responsive Styles & Media Queries
+   ========================================================================== */
+
+/* Tablet Layout (< 1024px) */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.75rem;
+  }
+  
+  .jobs-layout-grid {
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+  }
+
+  .job-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-card {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 32px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-brand {
+    max-width: 100%;
+  }
+}
+
+/* Mobile Devices (< 768px) */
+@media (max-width: 768px) {
+  /* Navigation Bar Drawer */
+  .nav-links {
+    display: none; /* Hide desktop links */
+  }
+
+  .hamburger-btn {
+    display: flex; /* Show Hamburger button */
+  }
+
+  .mobile-menu {
+    display: none;
+    animation: slideDown 0.3s ease-out forwards;
+  }
+
+  /* JavaScript will toggle active-menu class, showing the drawer */
+  .mobile-menu.active-menu {
+    display: flex;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hero adjustments */
+  .hero-section {
+    padding: 64px 0 48px 0;
+  }
+
+  .hero-title {
+    font-size: 2.25rem;
+    line-height: 1.2;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+    margin-bottom: 28px;
+  }
+
+  /* Hero search panel stacked */
+  .search-bar-hero {
+    flex-direction: column;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .search-input-wrapper {
+    padding: 8px 0;
+  }
+
+  .search-bar-hero .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    gap: 24px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .stat-item {
+    align-items: center;
+  }
+
+  .stat-num {
+    font-size: 1.75rem;
+  }
+
+  /* Layout grid shifts to single column stack */
+  .jobs-layout-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Filters panel toggleable/stacked on mobile */
+  .filters-sidebar {
+    position: static; /* Remove sticky */
+    padding: 20px;
+  }
+
+  /* Form row stacks on mobile */
+  .subscribe-form .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .subscribe-form .form-group-val {
+    width: 100%;
+  }
+
+  .subscribe-form .btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+  }
+
+  /* Footer stack */
+  .footer-nav {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    padding-top: 24px;
+  }
+}
+
+/* Tiny Screens (< 480px) */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.85rem;
+  }
+
+  .hero-stats {
+    gap: 16px;
+  }
+
+  .stat-num {
+    font-size: 1.5rem;
+  }
+
+  .job-card {
+    padding: 16px;
+  }
+
+  .card-top {
+    gap: 12px;
+  }
+
+  .company-logo-badge {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .card-title-group h3 {
+    font-size: 1.05rem;
+  }
+
+  .pagination-controls {
+    gap: 8px;
+  }
+
+  .page-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+  }
+}

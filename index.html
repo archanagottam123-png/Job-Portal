@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover premium tech career paths on CareerFlow. Search, filter, and apply for remote, hybrid, and onsite developer positions instantly.">
+  <title>CareerFlow - Discover Job Opportunities</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="navbar" role="banner">
+    <div class="nav-container">
+      <a href="#" class="logo" aria-label="CareerFlow Home">
+        <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor" stroke-width="2" />
+          <path d="M8 6V4C8 3.44772 8.44772 3 9 3H15C15.5523 3 16 3.44772 16 4V6" stroke="currentColor" stroke-width="2" />
+          <path d="M3 10H21" stroke="currentColor" stroke-width="2" />
+        </svg>
+        <span>CareerFlow</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#jobs-section" class="nav-link">Jobs</a>
+        <a href="#newsletter" class="nav-link">Alerts</a>
+      </nav>
+
+      <!-- Right Nav Options (Dark Mode Toggle & Mobile Hamburger) -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" />
+            <path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <button id="mobile-menu-toggle" class="hamburger-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <nav id="mobile-nav" class="mobile-menu" aria-hidden="true" role="navigation">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="#jobs-section" class="mobile-link">Jobs</a>
+      <a href="#newsletter" class="mobile-link">Alerts</a>
+    </nav>
+  </header>
+
+  <main role="main">
+
+    <!-- Hero / SaaS Banner Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-gradients">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+      </div>
+      
+      <div class="hero-container container">
+        <div class="hero-content">
+          <span class="badge">🚀 Platform Launched v1.0</span>
+          <h1 class="hero-title">Find Your Next <span class="gradient-text">Dream Job</span> With CareerFlow</h1>
+          <p class="hero-subtitle">Discover thousands of remote, flexible, and onsite developer openings from fast-growing startups and established tech companies.</p>
+          
+          <!-- Unified Hero Search Bar -->
+          <div class="search-bar-hero" role="search">
+            <div class="search-input-wrapper">
+              <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" />
+                <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <input type="text" id="hero-search-input" placeholder="Search by job title, skills, or tags..." aria-label="Search jobs">
+            </div>
+            <button id="hero-search-btn" class="btn btn-primary">Find Jobs</button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="stat-num">12+</strong>
+              <span class="stat-label">Active Jobs</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-num">5k+</strong>
+              <span class="stat-label">Applicants</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-num">98%</strong>
+              <span class="stat-label">Match Success</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Job Portal Section -->
+    <section id="jobs-section" class="jobs-section container">
+      <div class="section-header">
+        <h2 class="section-title">Explore Open Roles</h2>
+        <p class="section-subtitle">Use the search filters below to customize your job search feed.</p>
+      </div>
+
+      <div class="jobs-layout-grid">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar" aria-label="Filters Panel">
+          <div class="filter-header-row">
+            <h3 class="filter-sidebar-title">Filters</h3>
+            <button id="clear-filters-btn" class="btn-text" aria-label="Clear all active filters">Clear all</button>
+          </div>
+
+          <!-- Location Dropdown Filter -->
+          <div class="filter-group">
+            <label for="location-select" class="filter-label">Location</label>
+            <div class="custom-select-wrapper">
+              <select id="location-select" aria-label="Filter by Location">
+                <option value="all">All Locations</option>
+                <!-- Filled dynamically by JavaScript -->
+              </select>
+            </div>
+          </div>
+
+          <!-- Company Dropdown Filter -->
+          <div class="filter-group">
+            <label for="company-select" class="filter-label">Company</label>
+            <div class="custom-select-wrapper">
+              <select id="company-select" aria-label="Filter by Company">
+                <option value="all">All Companies</option>
+                <!-- Filled dynamically by JavaScript -->
+              </select>
+            </div>
+          </div>
+
+          <!-- Job Type Checkboxes -->
+          <div class="filter-group">
+            <span class="filter-label">Job Type</span>
+            <div class="checkbox-group">
+              <label class="checkbox-container">
+                <input type="checkbox" name="job-type" value="Full-time">
+                <span class="custom-checkbox"></span>
+                Full-time
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="job-type" value="Part-time">
+                <span class="custom-checkbox"></span>
+                Part-time
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="job-type" value="Remote">
+                <span class="custom-checkbox"></span>
+                Remote
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="job-type" value="Contract">
+                <span class="custom-checkbox"></span>
+                Contract
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" name="job-type" value="Internship">
+                <span class="custom-checkbox"></span>
+                Internship
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Listings and Results -->
+        <div class="listings-container">
+          <div class="listings-meta" aria-live="polite">
+            <span id="results-count" class="results-count">Loading opportunities...</span>
+          </div>
+
+          <!-- Alert / Error Banner -->
+          <div id="error-banner" class="error-banner hidden" role="alert">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+              <path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <div class="error-text-container">
+              <h4>Something went wrong</h4>
+              <p>Failed to retrieve job opportunities. Please check your network and try again.</p>
+            </div>
+            <button id="retry-btn" class="btn btn-secondary btn-sm">Retry</button>
+          </div>
+
+          <!-- Job Cards List -->
+          <div id="job-cards-grid" class="job-cards-grid">
+            <!-- Skeleton items placed here initially, managed by JS -->
+            <div class="skeleton-card">
+              <div class="skeleton-circle"></div>
+              <div class="skeleton-text skeleton-title"></div>
+              <div class="skeleton-text skeleton-sub"></div>
+              <div class="skeleton-tags">
+                <span class="skeleton-tag"></span>
+                <span class="skeleton-tag"></span>
+                <span class="skeleton-tag"></span>
+              </div>
+            </div>
+            <div class="skeleton-card">
+              <div class="skeleton-circle"></div>
+              <div class="skeleton-text skeleton-title"></div>
+              <div class="skeleton-text skeleton-sub"></div>
+              <div class="skeleton-tags">
+                <span class="skeleton-tag"></span>
+                <span class="skeleton-tag"></span>
+                <span class="skeleton-tag"></span>
+              </div>
+            </div>
+            <div class="skeleton-card">
+              <div class="skeleton-circle"></div>
+              <div class="skeleton-text skeleton-title"></div>
+              <div class="skeleton-text skeleton-sub"></div>
+              <div class="skeleton-tags">
+                <span class="skeleton-tag"></span>
+                <span class="skeleton-tag"></span>
+                <span class="skeleton-tag"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+          <div id="pagination-controls" class="pagination-controls hidden" aria-live="polite">
+            <button id="prev-page-btn" class="btn btn-outline" aria-label="Go to previous page">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Previous
+            </button>
+            <div id="page-numbers-container" class="page-numbers-container">
+              <!-- Dynamically populated page buttons -->
+            </div>
+            <button id="next-page-btn" class="btn btn-outline" aria-label="Go to next page">
+              Next
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscription Form Section -->
+    <section id="newsletter" class="newsletter-section">
+      <div class="newsletter-container container">
+        <div class="newsletter-card">
+          <div class="newsletter-info">
+            <h2 class="newsletter-title">Subscribe to Job Alerts</h2>
+            <p class="newsletter-subtitle">Never miss out on your perfect role. Get highly-tailored career opportunities sent to you weekly.</p>
+          </div>
+          <form id="subscribe-form" class="subscribe-form" novalidate>
+            <div class="form-row">
+              <div class="form-group-val">
+                <label for="subscriber-name" class="visually-hidden">Name</label>
+                <input type="text" id="subscriber-name" placeholder="Your Name" aria-required="true">
+                <span id="name-error" class="input-error-msg" aria-live="polite"></span>
+              </div>
+              <div class="form-group-val">
+                <label for="subscriber-email" class="visually-hidden">Email Address</label>
+                <input type="email" id="subscriber-email" placeholder="Your Email Address" aria-required="true">
+                <span id="email-error" class="input-error-msg" aria-live="polite"></span>
+              </div>
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <div id="subscribe-success" class="subscribe-success-banner hidden" role="status">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Successfully subscribed! Check your inbox to confirm.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container container">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor" stroke-width="2" />
+            <path d="M8 6V4C8 3.44772 8.44772 3 9 3H15C15.5523 3 16 3.44772 16 4V6" stroke="currentColor" stroke-width="2" />
+            <path d="M3 10H21" stroke="currentColor" stroke-width="2" />
+          </svg>
+          <span>CareerFlow</span>
+        </a>
+        <p class="footer-desc">The modern platform for discoverable software developer, product designer, and marketing careers.</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-nav-col">
+          <h4>For Candidates</h4>
+          <a href="#jobs-section">Browse Jobs</a>
+          <a href="#hero">Salaries</a>
+          <a href="#newsletter">Alerts</a>
+        </div>
+        <div class="footer-nav-col">
+          <h4>For Employers</h4>
+          <a href="#">Post a Job</a>
+          <a href="#">Pricing</a>
+          <a href="#">Talent Pool</a>
+        </div>
+        <div class="footer-nav-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 CareerFlow. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="#" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript -->
+  <script src="js/app.js"></script>
+</body>
+</html>
